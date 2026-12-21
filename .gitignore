@@ -1,0 +1,9 @@
+*.img
+*.tar.gz
+*.wav
+*.bak*
+*.key
+id_ed25519*
+shadow
+wpa_supplicant.conf
+app.ini
