@@ -6,3 +6,6 @@ Dokumentasi kontrol 100% lokal untuk **Danhui X9** (`Rockchip RK3308 robotbona V
 - **Voice Pack ID**: `edge-tts` (`id-ID-GadisNeural`) + `ffmpeg` `+12 dB` (`16 kHz` mono WAV), bind-mount `/userdata/Sound_id` -> `/oem/Sound/ko` (`amixer set Master 53`)
 - **No-Cloud**: comment `ota`, `logserver.rk`, dan `communicate_with_app_node` di `aplaunch.sh` & `demon.sh`
 - **Home Assistant**: `bona_ros.py` (retry + error map `103-125`), watchdog `bona_errtips.py`, `Find Me`, slider volume, dan UI 1-tab modern
+
+## Merek OEM Kembaran (`app.ini`)
+Board **Rockchip RK3308 (`robotbona V10`)** ini dipakai oleh banyak merek white-label, antara lain: `DANHUI_X9_LIFERO_RX9`, `LaubenRobot`, `Proscenic`, `Blaupunkt`, `Conga`, `Sencor`, `iClebo`, dan `Kitfort`.
